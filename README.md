@@ -1,16 +1,23 @@
-## Hi there 👋
+![](https://media1.tenor.com/m/RTXORfaYnY4AAAAC/asthetic-anime.gif)
+![](https://media1.tenor.com/m/L3zuzsg-lw0AAAAd/kevinmabrouk.gif)
 
-<!--
-**snowybiomesystem/snowybiomesystem** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## ***this sensation, it feels nice.*** ❄️
 
-Here are some ideas to get you started:
+System of *90+* sharing all, BPD, AuDHD. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Ages from 6-34. 🌨️
+System full of **fictives**.
+
+icon meanings : 
+🌙 : *" looks pretty! s-afk "*
+
+🛑 : BUSY!
+
+🟢 : online! INT 
+
+🗨️ : TALK TO ME
+
+🎭 : RP PLEASEE INT
+
+
+- Written By Fall( 🍁 )
