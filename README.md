@@ -9,6 +9,7 @@ Ages from 6-34. 🌨️
 System full of **fictives**.
 
 icon meanings : 
+
 🌙 : *" looks pretty! s-afk "*
 
 🛑 : BUSY!
